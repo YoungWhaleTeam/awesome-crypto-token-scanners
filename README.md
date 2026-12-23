@@ -29,6 +29,7 @@ Essential tools to verify smart contracts before interacting with new launches.
 - **[RugCheck](https://rugcheck.xyz)** — Instant risk analysis for Solana tokens (mint authority, LP lock, top holders).
 - **[Token Sniffer](https://tokensniffer.com)** — Automated smart contract audit and scam detection for EVM tokens.
 - **[GoPlus Security](https://gopluslabs.io)** — Open Web3 security data API and token risk scanner.
+- **[LASIIMOV Rug Check](https://lasiimov.com)** — Free 0-100 rug-risk score with reasons for memecoins on Solana, Base, BNB Chain and Ethereum, plus a keyless [API](https://lasiimov.com/developers). Run by a trading site.
 
 ## 📈 Mainstream Market Aggregators
 Once you've found a day-zero winner, track its long-term market cap and exchange listings here.
